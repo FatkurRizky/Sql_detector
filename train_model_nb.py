@@ -28,8 +28,8 @@ def train():
     model.fit(x_train, y_train)
     # simpan model
 
-    joblib.dump(model, 'models/wine_model_naive_bayes.pkl')
-    print("SUKSES! Model di simpan sebagai 'wine_model_naive_bayes.pkl'")
+    joblib.dump(model, 'models/naive_bayes.pkl')
+    print("SUKSES! Model di simpan sebagai 'naive_bayes.pkl'")
     return model, feature_names, x_test, y_test
 
 # akurasi
